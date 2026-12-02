@@ -1,0 +1,15 @@
+{
+ "n_flows": 259,
+ "packets_per_file_min_max": [
+  50,
+  50
+ ],
+ "first_client_initial_position": {
+  "1": 259
+ },
+ "client_initial_bursts_in_first_50": {
+  "1": 258,
+  "3": 1
+ },
+ "flows_with_retry_in_first_50": 259
+}

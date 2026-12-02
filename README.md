@@ -11,8 +11,9 @@ WARP ingress and in no other flow. High accuracy is therefore not the result.
 The result is that the encrypted side channels reveal the tunnel independently.
 On 504 sessions with session-level splitting, packet **length**, **direction**
 and **timing** (the last only at a client-side vantage) each suffice alone
-without reading any handshake field, and none is necessary. A defence that
-closes fewer than all three, simulated offline, is undone by adversarial
+without reading any handshake field, and removing any one produced no
+detectable drop (the paper bounds the loss; it does not claim equivalence). A
+defence that closes fewer than all three, simulated offline, is undone by
 retraining.
 
 This repository is the artefact behind the paper. Every number in the paper's

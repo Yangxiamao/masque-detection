@@ -257,7 +257,9 @@
   \foreach \r in {0,...,3}
     {\ifnum\r=\c \xoShut{0.55+\c*0.34}{-1.27-\r*0.26}
      \else \xoOpen{0.55+\c*0.34}{-1.27-\r*0.26}{\col}\fi}
-\node[align=center, anchor=north] at (1.21,-2.42) {drop one\\$\to$\,\emph{necessary?}};
+% 2026-11-30 ICOIN camera-ready M5: was "\emph{necessary?}" (the paper no
+%   longer uses "necessary"; Sec. IV-A reports a bound on the accuracy lost).
+\node[align=center, anchor=north] at (1.21,-2.42) {drop one\\$\to$\,\emph{any drop?}};
 % keep one: only the diagonal is present
 \foreach \c/\col in {0/chLen,1/chDir,2/chTime,3/chByte}
   \foreach \r in {0,...,3}

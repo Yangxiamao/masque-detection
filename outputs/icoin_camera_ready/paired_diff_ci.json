@@ -1,0 +1,434 @@
+{
+ "netmamba": {
+  "no_intervals": {
+   "n": 504,
+   "both_right": 504,
+   "b_only_ref_right": 0,
+   "c_only_abl_right": 0,
+   "both_wrong": 0,
+   "diff_pp": 0.0,
+   "mcnemar_exact_p": 1.0,
+   "tango95_pp": [
+    -0.7564287542566946,
+    0.7564287542566956
+   ],
+   "newcombe10_95_pp": [
+    -0.7564287542838,
+    0.7564287542838
+   ],
+   "tango_bonf11_pp": [
+    -1.5724881317646515,
+    1.5724881317646515
+   ],
+   "bootstrap95_pp": [
+    0.0,
+    0.0
+   ]
+  },
+  "no_direction": {
+   "n": 504,
+   "both_right": 504,
+   "b_only_ref_right": 0,
+   "c_only_abl_right": 0,
+   "both_wrong": 0,
+   "diff_pp": 0.0,
+   "mcnemar_exact_p": 1.0,
+   "tango95_pp": [
+    -0.7564287542566946,
+    0.7564287542566956
+   ],
+   "newcombe10_95_pp": [
+    -0.7564287542838,
+    0.7564287542838
+   ],
+   "tango_bonf11_pp": [
+    -1.5724881317646515,
+    1.5724881317646515
+   ],
+   "bootstrap95_pp": [
+    0.0,
+    0.0
+   ]
+  },
+  "no_bytes": {
+   "n": 504,
+   "both_right": 504,
+   "b_only_ref_right": 0,
+   "c_only_abl_right": 0,
+   "both_wrong": 0,
+   "diff_pp": 0.0,
+   "mcnemar_exact_p": 1.0,
+   "tango95_pp": [
+    -0.7564287542566946,
+    0.7564287542566956
+   ],
+   "newcombe10_95_pp": [
+    -0.7564287542838,
+    0.7564287542838
+   ],
+   "tango_bonf11_pp": [
+    -1.5724881317646515,
+    1.5724881317646515
+   ],
+   "bootstrap95_pp": [
+    0.0,
+    0.0
+   ]
+  },
+  "nolen_pad_nobytes": {
+   "n": 504,
+   "both_right": 502,
+   "b_only_ref_right": 2,
+   "c_only_abl_right": 0,
+   "both_wrong": 0,
+   "diff_pp": 0.3968253968253968,
+   "mcnemar_exact_p": 0.5,
+   "tango95_pp": [
+    -0.3626050588646488,
+    1.4351847692058028
+   ],
+   "newcombe10_95_pp": [
+    -0.4125511908664869,
+    1.4351847692057107
+   ],
+   "tango_bonf11_pp": [
+    -1.1819027672081617,
+    2.2858530172315517
+   ],
+   "bootstrap95_pp": [
+    0.0,
+    0.992063492063492
+   ]
+  },
+  "no_sizes": {
+   "n": 504,
+   "both_right": 500,
+   "b_only_ref_right": 4,
+   "c_only_abl_right": 0,
+   "both_wrong": 0,
+   "diff_pp": 0.7936507936507936,
+   "mcnemar_exact_p": 0.125,
+   "tango95_pp": [
+    0.03121863653023356,
+    2.0226678634209865
+   ],
+   "newcombe10_95_pp": [
+    -0.1046903952695884,
+    2.0226678634209794
+   ],
+   "tango_bonf11_pp": [
+    -0.7913174026528776,
+    2.9227053064476998
+   ],
+   "bootstrap95_pp": [
+    0.1984126984126984,
+    1.5873015873015872
+   ]
+  },
+  "nosizes_nobytes": {
+   "n": 504,
+   "both_right": 499,
+   "b_only_ref_right": 5,
+   "c_only_abl_right": 0,
+   "both_wrong": 0,
+   "diff_pp": 0.9920634920634921,
+   "mcnemar_exact_p": 0.0625,
+   "tango95_pp": [
+    0.22813048426495408,
+    2.3010734884843282
+   ],
+   "newcombe10_95_pp": [
+    0.0463666147998535,
+    2.3010734884843176
+   ],
+   "tango_bonf11_pp": [
+    -0.5960247203734669,
+    3.225042578629964
+   ],
+   "bootstrap95_pp": [
+    0.1984126984126984,
+    1.984126984126984
+   ]
+  },
+  "c1": {
+   "n": 504,
+   "both_right": 503,
+   "b_only_ref_right": 1,
+   "c_only_abl_right": 0,
+   "both_wrong": 0,
+   "diff_pp": 0.1984126984126984,
+   "mcnemar_exact_p": 1.0,
+   "tango95_pp": [
+    -0.5595169065740596,
+    1.1152191459865897
+   ],
+   "newcombe10_95_pp": [
+    -0.5754589233167214,
+    1.1152191459852245
+   ],
+   "tango_bonf11_pp": [
+    -1.3771954494864085,
+    1.943132213997711
+   ],
+   "bootstrap95_pp": [
+    0.0,
+    0.5952380952380952
+   ]
+  },
+  "c2": {
+   "n": 504,
+   "both_right": 504,
+   "b_only_ref_right": 0,
+   "c_only_abl_right": 0,
+   "both_wrong": 0,
+   "diff_pp": 0.0,
+   "mcnemar_exact_p": 1.0,
+   "tango95_pp": [
+    -0.7564287542566946,
+    0.7564287542566956
+   ],
+   "newcombe10_95_pp": [
+    -0.7564287542838,
+    0.7564287542838
+   ],
+   "tango_bonf11_pp": [
+    -1.5724881317646515,
+    1.5724881317646515
+   ],
+   "bootstrap95_pp": [
+    0.0,
+    0.0
+   ]
+  },
+  "c3": {
+   "n": 504,
+   "both_right": 504,
+   "b_only_ref_right": 0,
+   "c_only_abl_right": 0,
+   "both_wrong": 0,
+   "diff_pp": 0.0,
+   "mcnemar_exact_p": 1.0,
+   "tango95_pp": [
+    -0.7564287542566946,
+    0.7564287542566956
+   ],
+   "newcombe10_95_pp": [
+    -0.7564287542838,
+    0.7564287542838
+   ],
+   "tango_bonf11_pp": [
+    -1.5724881317646515,
+    1.5724881317646515
+   ],
+   "bootstrap95_pp": [
+    0.0,
+    0.0
+   ]
+  },
+  "c123": {
+   "n": 504,
+   "both_right": 504,
+   "b_only_ref_right": 0,
+   "c_only_abl_right": 0,
+   "both_wrong": 0,
+   "diff_pp": 0.0,
+   "mcnemar_exact_p": 1.0,
+   "tango95_pp": [
+    -0.7564287542566946,
+    0.7564287542566956
+   ],
+   "newcombe10_95_pp": [
+    -0.7564287542838,
+    0.7564287542838
+   ],
+   "tango_bonf11_pp": [
+    -1.5724881317646515,
+    1.5724881317646515
+   ],
+   "bootstrap95_pp": [
+    0.0,
+    0.0
+   ]
+  },
+  "c123_nobytes": {
+   "n": 504,
+   "both_right": 504,
+   "b_only_ref_right": 0,
+   "c_only_abl_right": 0,
+   "both_wrong": 0,
+   "diff_pp": 0.0,
+   "mcnemar_exact_p": 1.0,
+   "tango95_pp": [
+    -0.7564287542566946,
+    0.7564287542566956
+   ],
+   "newcombe10_95_pp": [
+    -0.7564287542838,
+    0.7564287542838
+   ],
+   "tango_bonf11_pp": [
+    -1.5724881317646515,
+    1.5724881317646515
+   ],
+   "bootstrap95_pp": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "rf": {
+  "no_intervals": {
+   "n": 504,
+   "both_right": 504,
+   "b_only_ref_right": 0,
+   "c_only_abl_right": 0,
+   "both_wrong": 0,
+   "diff_pp": 0.0,
+   "mcnemar_exact_p": 1.0,
+   "tango95_pp": [
+    -0.7564287542566946,
+    0.7564287542566956
+   ],
+   "newcombe10_95_pp": [
+    -0.7564287542838,
+    0.7564287542838
+   ],
+   "tango_bonf11_pp": [
+    -1.5724881317646515,
+    1.5724881317646515
+   ],
+   "bootstrap95_pp": [
+    0.0,
+    0.0
+   ],
+   "source": "per-flow rf_preds"
+  },
+  "no_direction": {
+   "n": 504,
+   "both_right": 504,
+   "b_only_ref_right": 0,
+   "c_only_abl_right": 0,
+   "both_wrong": 0,
+   "diff_pp": 0.0,
+   "mcnemar_exact_p": 1.0,
+   "tango95_pp": [
+    -0.7564287542566946,
+    0.7564287542566956
+   ],
+   "newcombe10_95_pp": [
+    -0.7564287542838,
+    0.7564287542838
+   ],
+   "tango_bonf11_pp": [
+    -1.5724881317646515,
+    1.5724881317646515
+   ],
+   "bootstrap95_pp": [
+    0.0,
+    0.0
+   ],
+   "source": "per-flow rf_preds"
+  },
+  "no_bytes": {
+   "n": 504,
+   "both_right": 504,
+   "b_only_ref_right": 0,
+   "c_only_abl_right": 0,
+   "both_wrong": 0,
+   "diff_pp": 0.0,
+   "mcnemar_exact_p": 1.0,
+   "tango95_pp": [
+    -0.7564287542566946,
+    0.7564287542566956
+   ],
+   "newcombe10_95_pp": [
+    -0.7564287542838,
+    0.7564287542838
+   ],
+   "tango_bonf11_pp": [
+    -1.5724881317646515,
+    1.5724881317646515
+   ],
+   "bootstrap95_pp": [
+    0.0,
+    0.0
+   ],
+   "source": "per-flow rf_preds"
+  },
+  "nolen_pad_nobytes": {
+   "n": 504,
+   "both_right": 502,
+   "b_only_ref_right": 2,
+   "c_only_abl_right": 0,
+   "both_wrong": 0,
+   "diff_pp": 0.3968253968253968,
+   "mcnemar_exact_p": 0.5,
+   "tango95_pp": [
+    -0.3626050588646488,
+    1.4351847692058028
+   ],
+   "newcombe10_95_pp": [
+    -0.4125511908664869,
+    1.4351847692057107
+   ],
+   "tango_bonf11_pp": [
+    -1.1819027672081617,
+    2.2858530172315517
+   ],
+   "bootstrap95_pp": null,
+   "source": "rf_summary.json confusion matrix (no per-flow file; bootstrap skipped)"
+  },
+  "no_sizes": {
+   "n": 504,
+   "both_right": 503,
+   "b_only_ref_right": 1,
+   "c_only_abl_right": 0,
+   "both_wrong": 0,
+   "diff_pp": 0.1984126984126984,
+   "mcnemar_exact_p": 1.0,
+   "tango95_pp": [
+    -0.5595169065740596,
+    1.1152191459865897
+   ],
+   "newcombe10_95_pp": [
+    -0.5754589233167214,
+    1.1152191459852245
+   ],
+   "tango_bonf11_pp": [
+    -1.3771954494864085,
+    1.943132213997711
+   ],
+   "bootstrap95_pp": [
+    0.0,
+    0.5952380952380952
+   ],
+   "source": "per-flow rf_preds"
+  },
+  "nosizes_nobytes": {
+   "n": 504,
+   "both_right": 501,
+   "b_only_ref_right": 3,
+   "c_only_abl_right": 0,
+   "both_wrong": 0,
+   "diff_pp": 0.5952380952380952,
+   "mcnemar_exact_p": 0.25,
+   "tango95_pp": [
+    -0.1656932111545512,
+    1.7352629428094875
+   ],
+   "newcombe10_95_pp": [
+    -0.2570060954665946,
+    1.735262942809479
+   ],
+   "tango_bonf11_pp": [
+    -0.9866100849537037,
+    2.6106624469684014
+   ],
+   "bootstrap95_pp": [
+    0.0,
+    1.3888888888888888
+   ],
+   "source": "per-flow rf_preds"
+  }
+ }
+}

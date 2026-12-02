@@ -1,0 +1,145 @@
+{
+ "rule": "see module docstring",
+ "total": {
+  "connects_min_max": [
+   102,
+   104
+  ],
+  "outer_5tuples_ge50_total": 259,
+  "second_handshake_earliest_packet_ge50": 475,
+  "second_handshake_earliest_packet_ge100": 475
+ },
+ "per_capture": {
+  "class1_Masque_iter1_20260616_011456.pcap": {
+   "connects_api_tcp_syn_distinct_ports": 103,
+   "outer_5tuples": 53,
+   "outer_5tuples_ge50": 51,
+   "outer_5tuples_ge100": 51,
+   "handshakes_raw_bursts_total": 105,
+   "handshakes_confirmed_by_retry_total": 102,
+   "confirmed_handshakes_per_5tuple_ge50": {
+    "2": 51
+   },
+   "first_confirmed_handshake_position_ge50": {
+    "1": 51
+   },
+   "second_handshake_earliest_packet_ge50": 572,
+   "second_handshake_earliest_packet_ge100": 572,
+   "second_handshake_packet_median_ge50": 3053,
+   "seconds_between_handshakes_min_median_max_ge50": [
+    10.1,
+    11.0,
+    311.7
+   ],
+   "packets_per_5tuple_ge50_min_median": [
+    1438,
+    6716
+   ]
+  },
+  "class1_Masque_iter2_20260616_020231.pcap": {
+   "connects_api_tcp_syn_distinct_ports": 104,
+   "outer_5tuples": 52,
+   "outer_5tuples_ge50": 52,
+   "outer_5tuples_ge100": 52,
+   "handshakes_raw_bursts_total": 106,
+   "handshakes_confirmed_by_retry_total": 104,
+   "confirmed_handshakes_per_5tuple_ge50": {
+    "2": 52
+   },
+   "first_confirmed_handshake_position_ge50": {
+    "1": 51,
+    "4": 1
+   },
+   "second_handshake_earliest_packet_ge50": 544,
+   "second_handshake_earliest_packet_ge100": 544,
+   "second_handshake_packet_median_ge50": 3080,
+   "seconds_between_handshakes_min_median_max_ge50": [
+    7.2,
+    11.1,
+    311.8
+   ],
+   "packets_per_5tuple_ge50_min_median": [
+    1226,
+    6393
+   ]
+  },
+  "class1_Masque_iter3_20260616_024916.pcap": {
+   "connects_api_tcp_syn_distinct_ports": 102,
+   "outer_5tuples": 52,
+   "outer_5tuples_ge50": 52,
+   "outer_5tuples_ge100": 52,
+   "handshakes_raw_bursts_total": 104,
+   "handshakes_confirmed_by_retry_total": 104,
+   "confirmed_handshakes_per_5tuple_ge50": {
+    "2": 52
+   },
+   "first_confirmed_handshake_position_ge50": {
+    "1": 52
+   },
+   "second_handshake_earliest_packet_ge50": 505,
+   "second_handshake_earliest_packet_ge100": 505,
+   "second_handshake_packet_median_ge50": 2770,
+   "seconds_between_handshakes_min_median_max_ge50": [
+    10.0,
+    11.1,
+    311.6
+   ],
+   "packets_per_5tuple_ge50_min_median": [
+    1442,
+    5887
+   ]
+  },
+  "class1_Masque_iter4_20260616_033553.pcap": {
+   "connects_api_tcp_syn_distinct_ports": 104,
+   "outer_5tuples": 52,
+   "outer_5tuples_ge50": 52,
+   "outer_5tuples_ge100": 52,
+   "handshakes_raw_bursts_total": 104,
+   "handshakes_confirmed_by_retry_total": 104,
+   "confirmed_handshakes_per_5tuple_ge50": {
+    "2": 52
+   },
+   "first_confirmed_handshake_position_ge50": {
+    "1": 52
+   },
+   "second_handshake_earliest_packet_ge50": 475,
+   "second_handshake_earliest_packet_ge100": 475,
+   "second_handshake_packet_median_ge50": 2679,
+   "seconds_between_handshakes_min_median_max_ge50": [
+    10.0,
+    11.2,
+    311.9
+   ],
+   "packets_per_5tuple_ge50_min_median": [
+    1516,
+    6009
+   ]
+  },
+  "class1_Masque_iter5_20260616_042318.pcap": {
+   "connects_api_tcp_syn_distinct_ports": 104,
+   "outer_5tuples": 52,
+   "outer_5tuples_ge50": 52,
+   "outer_5tuples_ge100": 52,
+   "handshakes_raw_bursts_total": 104,
+   "handshakes_confirmed_by_retry_total": 104,
+   "confirmed_handshakes_per_5tuple_ge50": {
+    "2": 52
+   },
+   "first_confirmed_handshake_position_ge50": {
+    "1": 52
+   },
+   "second_handshake_earliest_packet_ge50": 487,
+   "second_handshake_earliest_packet_ge100": 487,
+   "second_handshake_packet_median_ge50": 2536,
+   "seconds_between_handshakes_min_median_max_ge50": [
+    10.0,
+    11.0,
+    311.7
+   ],
+   "packets_per_5tuple_ge50_min_median": [
+    1402,
+    5838
+   ]
+  }
+ }
+}

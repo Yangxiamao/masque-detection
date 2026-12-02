@@ -70,6 +70,7 @@ another path is given. Section numbers follow the paper.
 |---|---|---|
 | 504 sessions; 245 Direct / 259 MASQUE by observed peer; 259 of 270 WARP-on flows reach 162.159, no WARP-off flow does | `outputs/peer_prefix_check.json`; `outputs/e3_kfold/error_analysis_e3.json` (`label_noise_flows`) | `python experiments/check_peer_prefix.py` |
 | The 11 relabelled flows have Direct's handshake (1250 B Initial = 1292 B frame, 8-byte client Initial DCID, no Retry) | `outputs/handshake_fields/summary.json` | `python experiments/analyze_handshake_fields.py` |
+| The server names of at least 14 Direct flows point to applications other than the browser; excluding them at test time changes no Table I accuracy by more than 0.4 points (at most 0.28 for the 14, 0.38 with two further suspected flows) | `outputs/icoin_camera_ready/drop_nonbrowser.json`, `summary.md` (part D); the per-flow flags are in `outputs/icoin_camera_ready/nonbrowser_flags_v1.csv` (server names withheld) | `python experiments/icoin_camera_ready_stats.py` |
 | Capture-run labels: 98.81% [97.43, 99.45], five of six errors among the 11 | `outputs/selrule_diag/orig/fold*/preds_acc_loss.json`, `summary_selrule.json` (`labels.orig.rules.acc_loss`) | `python experiments/run_selrule_diag.py` |
 | Attrition 56.0% vs 37.6% of conversations, Fisher p = 1.1e-9, medians 2019 vs 33 packets (by capture run) | `outputs/e6_attrition/summary_attrition.json` | `python experiments/analyze_flow_attrition.py` (raw pcaps) |
 | Model selection: highest validation accuracy, ties by lowest validation loss | `outputs/selrule_diag/summary_selrule.json` (relabelled full: first-max 97.02% vs tie-break 100.00%) | `python experiments/run_selrule_diag.py` |
@@ -87,6 +88,17 @@ another path is given. Section numbers follow the paper.
 | No-Sizes 99.21 | `no_sizes` | `rf_table1.json` |
 | Length / Direction / Timing / Bytes only 100.00 / 99.60 / 99.01 / 75.99 | `suff_mag`, `suff_dir`, `nosizes_nobytes`, `suff_bytes` | `rf_table1.json` |
 | p column (exact McNemar, Holm over 11) | `outputs/relabel_sel/mcnemar_table1_family11.json` | |
+
+IV-A (bound on the accuracy lost): 95% score interval for a paired difference
+(Tango 1998), one comparison at a time, full model minus ablated model on the
+same 504 sessions. Upper limits 0.76 points without timing, direction or bytes,
+1.44 without length (both detectors), 2.02 without sizes for NetMamba+ (lower
+limit 0.03, the only interval that excludes zero) and 1.12 for the forest; the
+forest loses 0, 0, 0, 2 and 1 sessions ->
+`outputs/icoin_camera_ready/paired_diff_ci.json`, `summary.md` (part B).
+`python experiments/icoin_camera_ready_stats.py` reads only committed
+predictions and asserts that its discordant counts equal
+`mcnemar_table1_family11.json`. No equivalence margin is set.
 
 IV-B: random forest on 24 length statistics 100% in every fold ->
 `outputs/e6_classical_relabel/summary_classical_baselines.json`
@@ -147,6 +159,7 @@ padded) is the `advmo` row of Table II.
 |---|---|---|
 | Steady state (packets 51-100) 99.33% [98.05, 99.77] vs 100.00% on the first window of the same 448 sessions, p = 0.25, majority 57.81% | `outputs/e3_kfold_sel/steady/`, `steady_cli/`, `head448/`; `outputs/e6_steady_sel/summary_e6_steady.json`, `summary_steady_client_anchor.json` | `MASQUE_SELRULE=acc_loss python experiments/run_e6_steady.py --stage train` |
 | Steady-state single channels: length 99.78, direction 89.96, timing 96.65 (RF 99.33 / 91.74 / 97.77); direction loses 44 and gains 2 against the full model, timing loses 12 | `outputs/e3_kfold_sel/steady_suff_len/`, `steady_cli_suff_dir/`, `steady_suff_time/`; `outputs/e6_steady_sel/summary_steady_suff.json`, `summary_steady_client_anchor.json` | after the row above: `python experiments/run_steady_suff.py --stage all`, then `python experiments/run_steady_client_anchor.py --stage all` (re-uses the committed `e6_steady_cli_feat`; extraction runs only if it is missing) |
+| Each MASQUE flow holds two visits; the second outer handshake starts no earlier than packet 475 | `outputs/icoin_camera_ready/tunnel_check_raw.json` (`total`), `tunnel_check_split.json` | `python experiments/icoin_camera_ready_tunnel_check.py` (raw captures and per-flow pcaps, not in git) |
 | Direct 103 peers in 35 /16; all 259 MASQUE flows to 162.159.198.2 | `outputs/peer_prefix_check.json` (`relabelled`) | `python experiments/check_peer_prefix.py` |
 | All 49 Cloudflare-destined Direct flows held out stay Direct, CI [92.7, 100.0]; leave-one-/16-out 168/168, CI [97.8, 100.0] | `outputs/e4_cloudflare_relabel_sel/cf_holdout/preds.json`, `groupout_*/preds.json`, `summary_e4.json` | `MASQUE_RELABEL=1 python pipeline/split_data_e4.py --all`; `MASQUE_SELRULE=acc_loss MASQUE_RELABEL=1 python experiments/run_e4_cloudflare.py` |
 | P-A/P-B/P-C: 1250 B Initial in all 245 Direct, 1200 B in 97% of MASQUE; Retry in 259/259 vs 0/245 | `outputs/header_geometry_relabel/summary_header_geometry.json` | `MASQUE_RELABEL=1 python experiments/analyze_header_geometry.py` (per-flow pcaps) |
